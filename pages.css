@@ -1,0 +1,20 @@
+/* Shared look for the plain reading pages: privacy, terms, support. */
+:root{--bg:#5B4BFF;--fg:#1E1B3A;--muted:#55517A;--link:#4A3BE8;--sun:#FFC83D;--display:'Fredoka',system-ui,sans-serif;--body:'Nunito',system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:#F6F4FF;color:var(--fg);font-family:var(--body);font-weight:600;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+.bar{background:var(--bg)}
+.bar a{display:flex;align-items:center;gap:10px;max-width:760px;margin:0 auto;padding:16px 20px;color:#fff;text-decoration:none;font-family:var(--display);font-weight:700;font-size:24px}
+.bar svg{width:34px;height:34px}
+main{max-width:760px;margin:0 auto;padding:36px 20px 20px}
+.sheet{background:#fff;border-radius:26px;padding:clamp(24px,5vw,48px);box-shadow:0 10px 30px rgba(62,48,170,.10)}
+h1,h2{font-family:var(--display);text-wrap:balance}
+h1{font-size:clamp(32px,5vw,44px);line-height:1.1;margin:0 0 6px}
+h2{font-size:23px;margin:34px 0 8px}
+p{margin:0 0 14px}
+.date{color:var(--muted);font-size:15px;margin-bottom:22px}
+.short{background:#F6F4FF;border-radius:18px;padding:18px 20px;margin-bottom:8px}
+.short p:last-child{margin-bottom:0}
+a{color:var(--link);font-weight:800}
+a:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+footer{max-width:760px;margin:0 auto;padding:18px 20px 44px;text-align:center;font-size:14px;font-weight:700;color:var(--muted);line-height:1.9}
+footer a{margin-inline:6px}
