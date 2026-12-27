@@ -139,9 +139,8 @@ ${COODO_FACE}</svg>`;</script>
 <script>
 document.getElementById('logo').innerHTML=`<svg viewBox="0 0 120 120"><rect x="8" y="8" width="104" height="104" rx="32" fill="#FF7A59"/><g transform="translate(60 60) scale(.78) translate(-60 -60)">${COODO_FACE}</g></svg>`;
 document.getElementById('mascot').innerHTML=COODO;
-// Signups: set SIGNUP_ENDPOINT to the Formspree form address to collect emails on the page.
-// Until then the button opens an email to hello@coodo.app, so nobody is told they are on a list that does not exist.
-const SIGNUP_ENDPOINT='';
+// Signups post to the Formspree form below. If that ever fails, the visitor is pointed to hello@coodo.app instead.
+const SIGNUP_ENDPOINT='https://formspree.io/f/xyejlqrj';
 const form=document.getElementById('form'),thanks=document.getElementById('thanks');
 function say(html){ form.style.display='none'; thanks.innerHTML=html; thanks.style.display='block'; }
 form.addEventListener('submit',async e=>{ e.preventDefault(); const v=document.getElementById('email').value.trim(); if(!v) return;
